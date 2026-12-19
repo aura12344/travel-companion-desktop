@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+out/
+src/renderer/dist/
+release/
+
+# 环境变量（含密钥，不入库）
+.env
+.env.local
+
+# SQLite 数据库文件
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# 日志
+*.log
