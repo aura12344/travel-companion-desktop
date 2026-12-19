@@ -31,4 +31,4 @@
 ## 视频与仓库链接（提交前补充）
 
 - 视频链接：`（待补充）`
-- 仓库链接：`（待补充）`
+- 仓库链接：https://github.com/aura12344/travel-companion-desktop

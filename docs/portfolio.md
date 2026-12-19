@@ -168,7 +168,7 @@ Electron（可安装桌面壳）+ React + Vite（前端）+ SQLite/better-sqlite
 
 ## 五、源码与视频
 
-- 源码仓库链接：`（待补充：GitHub 仓库链接，提交前填写）`
+- 源码仓库链接：https://github.com/aura12344/travel-companion-desktop
 - 演示视频链接：`（待补充：演示视频链接，提交前录制并填写）`
 
 ## 六、工具说明
@@ -250,7 +250,7 @@ AI 参与生成的部分、提示词策略与本人判断详见 `docs/ai-usage.m
 | 攻略导出 | 未完成 | 范围外 |
 | 用户登录/个人主页 | 未完成 | 范围外（本地应用，无需账号） |
 | 演示视频 | 未完成 | 需本人录制并出声讲解（见 `docs/demo-script.md`） |
-| GitHub 仓库链接 | 未完成 | 占位，提交前补充 |
+| GitHub 仓库链接 | 已完成 | https://github.com/aura12344/travel-companion-desktop |
 
 ## 十、复盘
 
